@@ -73,7 +73,7 @@
     "case-police": "^1.0.0",
     "eslint": "^8.57.1",
     "fs-extra": "^11.2.0",
-    "glob": "^11.0.0",
+    "glob": "^14.0.6",
     "prettier": "^3.5.3",
     "remark-cli": "^12.0.1",
     "typescript": "^5.7.2"
